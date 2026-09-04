@@ -1,7 +1,7 @@
 <!-- HEADER -->
 <div align="center">
   <img src="https://media.tenor.com/GfSX-u7VGM4AAAAM/coding.gif" width="200" />
-  <h1 style="color:#00f5ff;">Agustín López</h1>
+  <h1 style="color:#00f5ff;">Agustín Nicolás López</h1>
   <h3 style="color:#ff00ff;">Software Development Student | Web & Databases Enthusiast</h3>
 </div>
 
