@@ -1,19 +1,19 @@
-<!-- HEADER -->
 <div align="center">
   <img src="https://media.tenor.com/GfSX-u7VGM4AAAAM/coding.gif" width="200" />
   <h1 style="color:#00f5ff;">Agustín Nicolás López</h1>
-  <h3 style="color:#ff00ff;">Software Development Student | Web & Databases Enthusiast</h3>
+  <h3 style="color:#ff00ff;">Full Stack Developer Jr | UTN Student</h3>
 </div>
 
 ---
 
 ## 🛰️ About Me
-- 🎓 Advanced student at **National Technological University (UTN)**  
-- 💻 Focused on **Software Development, Databases, and Web Programming**  
-- 🌐 Interested in **REST APIs, clean code practices, and full-stack projects**  
-- 🚀 Always exploring new tech to push boundaries  
+- 🎓 Advanced student at **National Technological University (UTN)** (4 courses and thesis remaining)
+- 💻 **Full Stack Developer** with hands-on experience in **JavaScript, TypeScript, Python, Node.js, and SQL/NoSQL**
+- 🌐 Focused on building end-to-end web applications, designing **RESTful APIs**, and database architecture
+- 🚀 Open to work as a **Trainee / Junior Developer**
 
 ---
+
 ## 💻 Tech Stack
 
 <div align="center">
