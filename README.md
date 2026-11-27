@@ -1,99 +1,123 @@
 <div align="center">
-  <img src="https://media.tenor.com/GfSX-u7VGM4AAAAM/coding.gif" width="200" />
-  <h1 style="color:#00f5ff;">Agustín Nicolás López</h1>
-  <h3 style="color:#ff00ff;">Full Stack Developer Jr | UTN Student</h3>
+
+# Agustín Nicolás López
+
+### Full Stack Developer · Angular · TypeScript · NestJS · Supabase
+**University Technician in Programming — UTN-FRA**
+
+<a href="https://agusslo.github.io/CV-LopezAgustin"><img src="https://img.shields.io/badge/Portfolio-1f5fa8?style=for-the-badge&logo=githubpages&logoColor=white"/></a>
+<a href="https://www.linkedin.com/in/aguslopezz/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+<a href="mailto:agus.lopez042004@gmail.com"><img src="https://img.shields.io/badge/Email-333?style=for-the-badge&logo=gmail&logoColor=white"/></a>
+
 </div>
 
 ---
 
-## 🛰️ About Me
-- 🎓 Advanced student at **National Technological University (UTN)** (4 courses and thesis remaining)
-- 💻 **Full Stack Developer** with hands-on experience in **JavaScript, TypeScript, Python, Node.js, and SQL/NoSQL**
-- 🌐 Focused on building end-to-end web applications, designing **RESTful APIs**, and database architecture
-- 🚀 Open to work as a **Trainee / Junior Developer**
+## 👨‍💻 About me
+- 🎓 **University Technician in Programming** — National Technological University (UTN), Avellaneda Regional Faculty. Graduated in 2026 (diploma in process).
+- 💻 I build complete web apps, from data modeling to deployment: **Angular + TypeScript** on the front, **NestJS + MongoDB** or **Supabase (PostgreSQL)** on the back.
+- 🔐 Hands-on with **REST APIs, JWT authentication, Row Level Security, realtime, PWAs, push notifications and automated testing**.
+- 🤝 Team work with Git (branches per member, feature-based deliveries) and 4+ years leading teams in customer-facing roles.
+- 🚀 **Open to Junior Full Stack / Frontend roles.**
 
 ---
 
-## 💻 Tech Stack
+## 🛠️ Featured projects
+
+| Project | What it is | Stack | Links |
+|---|---|---|---|
+| **TONARI** | Social network for anime and manga communities: posts, comments, followers, Google and Discord login, admin dashboard with charts | Angular · NestJS · MongoDB · JWT · Cloudinary · PWA | [Live](https://tonari-front.vercel.app) · [Code](https://github.com/Agusslo/tonari) |
+| **Hollownest Cinema** | Movie ticketing system: realtime seat booking, PDF tickets with QR validation, loyalty points, role-based admin panel | Angular · Supabase (RLS, Realtime) · PWA | [Live](https://hollownestcinema.vercel.app) · [Code](https://github.com/Agusslo/HollownestCinema) |
+| **OverCooked 2026** | Restaurant mobile app (team of 4): staff, dishes and tables management, QR scanning, push notifications | Ionic · Angular · Capacitor · Supabase (Edge Functions) | [Live](https://overcooked-one.vercel.app) · [Code](https://github.com/Agusslo/OverCooked-2026) |
+| **Online menu with WhatsApp orders** | Self-managed menu for local businesses, with an admin panel and order building sent straight to WhatsApp | Web app · WhatsApp deep links | [Code](https://github.com/Agusslo/catalogo-demo) |
+
+---
+
+## 💻 Tech stack
 
 <div align="center">
 
 <table>
 <tr>
-<td align="center"><b>Languages</b></td>
-<td align="center"><b>Frameworks & Styling</b></td>
-<td align="center"><b>IDEs & Tools</b></td>
-<td align="center"><b>Databases</b></td>
+<td align="center"><b>Frontend</b></td>
+<td align="center"><b>Backend</b></td>
+<td align="center"><b>Data & cloud</b></td>
+<td align="center"><b>Tools</b></td>
+<td align="center"><b>Other languages</b></td>
 </tr>
-
 <tr>
 <td align="center">
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg" width="40"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" width="40"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" width="40"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" width="40"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/angular/angular-original.svg" width="40" title="angular"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" width="40" title="typescript"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" width="40" title="javascript"/>
 <br><br>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" width="40"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="40"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/csharp/csharp-original.svg" width="40"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" width="40"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/lua/lua-original.svg" width="40"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" width="40" title="html5"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" width="40" title="css3"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/sass/sass-original.svg" width="40" title="sass"/>
+<br><br>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/ionic/ionic-original.svg" width="40" title="ionic"/>
+<img src="https://img.shields.io/badge/PWA-5A0FC8?style=flat-square&logo=pwa&logoColor=white"/>
 </td>
-
 <td align="center">
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/angular/angular-original.svg" width="40"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/sass/sass-original.svg" width="40"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nestjs/nestjs-original.svg" width="40" title="nestjs"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" width="40" title="nodejs"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/express/express-original.svg" width="40" title="express"/>
 <br><br>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/express/express-original.svg" width="40"/>
+<img src="https://img.shields.io/badge/JWT-000000?style=flat-square&logo=jsonwebtokens&logoColor=white"/>
+<img src="https://img.shields.io/badge/REST-1f5fa8?style=flat-square&logo=fastapi&logoColor=white"/>
 </td>
-
 <td align="center">
-<img src="https://cdn.worldvectorlogo.com/logos/eclipse-11.svg" width="40"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" width="40"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/visualstudio/visualstudio-plain.svg" width="40"/>
-<img src="https://upload.wikimedia.org/wikipedia/commons/9/98/Apache_NetBeans_Logo.svg" width="40"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/supabase/supabase-original.svg" width="40" title="supabase"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" width="40" title="postgresql"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" width="40" title="mongodb"/>
 <br><br>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" width="40"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" width="40"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" width="40"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" width="40"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" width="40" title="mysql"/>
+<img src="https://img.shields.io/badge/SQL%20Server-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white"/>
+<img src="https://img.shields.io/badge/Cloudinary-3448C5?style=flat-square&logo=cloudinary&logoColor=white"/>
 </td>
-
 <td align="center">
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" width="40"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" width="40"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" width="40" title="git"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" width="40" title="github"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vercel/vercel-original.svg" width="40" title="vercel"/>
 <br><br>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" width="40"/>
-<br><br>
-<b>SQL</b>
-<br><br>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/supabase/supabase-original.svg" width="40"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" width="40" title="linux"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" width="40" title="vscode"/>
+<img src="https://img.shields.io/badge/Capacitor-119EFF?style=flat-square&logo=capacitor&logoColor=white"/>
+<img src="https://img.shields.io/badge/Vitest-6E9F18?style=flat-square&logo=vitest&logoColor=white"/>
 </td>
-
+<td align="center">
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/csharp/csharp-original.svg" width="40" title="csharp"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" width="40" title="java"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="40" title="python"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg" width="40" title="c"/>
+</td>
 </tr>
 </table>
 
 </div>
 
+**Also studied in coursework:** Signals, reactive forms, interceptors, lazy loading, NestJS DTOs and validation, JWT and cookies, WebSockets (rooms), microservices, cron jobs, caching with TTL, Supabase Edge Functions, AI API integration.
+
 ---
 
-## 📊 GitHub Stats
+## 📜 Education & certifications
+- 🎓 **University Technician in Programming** — UTN-FRA, 2022–2026 (diploma in process)
+- ☁️ **Oracle Cloud Infrastructure 2025 Certified AI Foundations Associate** — Oracle, 2025
+- 🌎 **English, Level 6 (CEFR A2)** — Language Laboratory, FFyL (UBA), 2026
+
+---
+
+## 📊 GitHub stats
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=Agusslo&show_icons=true&theme=radical" height="150"/>
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Agusslo&theme=radical" height="150"/>
+  <img src="https://streak-stats.demolab.com/?user=Agusslo&theme=radical" height="150"/>
 </p>
 
 ---
 
-## 📲 Connect
+## 📲 Let's connect
 <p align="center">
-  <a href="https://instagram.com/agusscoo_" target="_blank">
-    <img src="https://img.shields.io/badge/-Instagram-%23E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
-  </a>
-  <a href="mailto:agus.lopez042004@gmail.com">
-    <img src="https://img.shields.io/badge/-Gmail-%23333?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
-  <a href="https://www.linkedin.com/in/aguslopezz/" target="_blank">
-    <img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
+  <a href="https://agusslo.github.io/CV-LopezAgustin"><img src="https://img.shields.io/badge/Portfolio-1f5fa8?style=for-the-badge&logo=githubpages&logoColor=white"/></a>
+  <a href="https://www.linkedin.com/in/aguslopezz/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+  <a href="mailto:agus.lopez042004@gmail.com"><img src="https://img.shields.io/badge/Email-333?style=for-the-badge&logo=gmail&logoColor=white"/></a>
 </p>
