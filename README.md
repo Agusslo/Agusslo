@@ -40,10 +40,10 @@ flowchart LR
 
 | Project | What it is | Stack | Links |
 |---|---|---|---|
-| **TONARI** | Social network for anime and manga communities: posts, comments, followers, Google and Discord login, admin dashboard with charts | Angular · NestJS · MongoDB · JWT · Cloudinary · PWA | [Live](https://tonari-front.vercel.app) · [Code](https://github.com/Agusslo/tonari) |
-| **Hollownest Cinema** | Movie ticketing system: realtime seat booking, PDF tickets with QR validation, loyalty points, role-based admin panel | Angular · Supabase (RLS, Realtime) · PWA | [Live](https://hollownestcinema.vercel.app) · [Code](https://github.com/Agusslo/HollownestCinema) |
-| **OverCooked 2026** | Restaurant mobile app (team of 4): staff, dishes and tables management, QR scanning, push notifications | Ionic · Angular · Capacitor · Supabase (Edge Functions) | [Live](https://overcooked-one.vercel.app) · [Code](https://github.com/Agusslo/OverCooked-2026) |
-| **Online menu with WhatsApp orders** | Self-managed menu for local businesses, with an admin panel and order building sent straight to WhatsApp | Web app · WhatsApp deep links | [Code](https://github.com/Agusslo/catalogo-demo) |
+| **TONARI** | Social network for anime and manga communities: posts, comments, followers, Google and Discord login, admin dashboard with charts | Angular · NestJS · MongoDB · JWT · Cloudinary · PWA | [Live](https://tonari-front.vercel.app/) · [Code](https://github.com/Agusslo/tonari) |
+| **Hollownest Cinema** | Movie ticketing system: realtime seat booking, PDF tickets with QR validation, loyalty points, role-based admin panel | Angular · Supabase (RLS, Realtime) · PWA | [Live](https://hollownestcinema.vercel.app/) · [Code](https://github.com/Agusslo/HollownestCinema) |
+| **OverCooked 2026** | Restaurant mobile app (team of 4): staff, dishes and tables management, QR scanning, push notifications | Ionic · Angular · Capacitor · Supabase (Edge Functions) | [Live](https://overcooked-one.vercel.app/) · [Code](https://github.com/Agusslo/OverCooked-2026) |
+| **Online menu with WhatsApp orders** | Self-managed menu for local businesses, with an admin panel and order building sent straight to WhatsApp | Web app · WhatsApp deep links | [Live](https://catalogo-demo-delta.vercel.app/) · [Code](https://github.com/Agusslo/catalogo-demo) |
 
 ---
 
